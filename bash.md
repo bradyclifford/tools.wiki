@@ -1,3 +1,10 @@
+# Symbolic Links
+
+Add to user path:
+```
+ln -s "$(pwd)/dev-login.sh" ~/bin/ffm-dev-login
+``
+
 # Search Text
 ```
 tail file.log -f | grep pattern

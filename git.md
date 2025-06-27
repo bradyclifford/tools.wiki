@@ -50,3 +50,16 @@ git submodule add https://github.com/bradyclifford/myRepo
 
 ```bash
 git config --global core.untrackedCache true
+
+### If you're on a non-native FS (like WSL or Docker on Mac), try:
+
+```bash
+git config --global core.preloadIndex true
+```
+
+### As a last resort, rebuild the index:
+
+```bash
+rm -f .git/index
+git reset
+```

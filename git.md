@@ -43,3 +43,10 @@ I am actually not a fan of this method.  It basically lets you add a repo to ano
 ```
 git submodule add https://github.com/bradyclifford/myRepo
 ```
+
+## 🛠 Fixes & Workarounds
+
+### 🔧 Enable faster status with `core.untrackedCache` (if not already)
+
+```bash
+git config --global core.untrackedCache true
